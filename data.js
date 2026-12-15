@@ -1,5 +1,7 @@
 /* Guia de conteúdo · Dr. Nichollas Mourão · Medicina, esporte e performance
    Conceito central: PERFORMANCE É CONSTRUÇÃO.
+   Modalidades: HYROX, CrossFit, Corrida de rua, Ciclismo, Tênis, Beach Tennis + Clínica.
+   Roteiros 01–15 vêm do PDF da linha editorial; 16–27 (corrida, beach, crossfit) foram criados no mesmo padrão.
    Formatos: R Reels · C Carrossel · S Stories · P Post estático · A Anúncio em vídeo · I Anúncio estático
    CTA de fundo: A = "Clique e agende a sua consulta" · E = "Clique e fale com a minha equipe"
    RT = roteiros prontos da linha editorial: [nº, título, capa, cenário, duração, roteiro, [[story, texto], ...]] */
@@ -247,6 +249,246 @@ ciclismo: {
   ['Dá para perder peso na fase de base?','Pode ser o melhor momento, desde que sem perder músculo e sem comprometer a recuperação.'],
   ['Ferro baixo pode deixar o pedal mais pesado?','Pode contribuir para cansaço e queda de rendimento. Só o exame confirma.'],
   ['A calorimetria precisa de preparo?','Sim, existe um preparo padrão, com jejum e repouso. A equipe orienta ao agendar.']
+ ]
+},
+
+crossfit: {
+ n:'CrossFit', s:'CrossFit', slug:'crossfit', c:'#B0586B',
+ p:'Intensidade exige estrutura.',
+ d:'Força e condicionamento em alta intensidade, quase todo dia. Recuperação, energia de verdade e suplementação com motivo.',
+ RT:[
+  ['24','Pré-treino não é estratégia','Energia de verdade.','Box, antes da aula.','25s',
+   'Se você precisa de um pré-treino cada vez mais forte pra conseguir fazer o WOD, talvez o problema não seja falta de estímulo. Sono ruim, pouca comida, recuperação insuficiente e até deficiências nutricionais derrubam a energia de quem treina. Antes de aumentar a dose do pré-treino, vale entender o que tá acontecendo com o seu organismo.',
+   [['Story 1 · Topo: Energia no box','Pergunta sincera pra quem faz CrossFit: você consegue treinar bem sem pré-treino?'],
+    ['Story 2 · Enquete','Você usa pré-treino? · Todo treino. · Às vezes ou nunca.'],
+    ['Story 3 · Fechamento','Energia de verdade vem de sono, comida e exames em dia. Estimulante só mascara o cansaço.']]],
+  ['25','Recuperação entre WODs','Intensidade cobra a conta.','Box, depois do treino.','25s',
+   'O CrossFit junta força e condicionamento no mesmo treino, quase todo dia, em alta intensidade. Se a recuperação não acompanha, a carga para de subir, as dores não passam e o rendimento cai. Proteína distribuída no dia, carboidrato suficiente, sono e exames em dia fazem parte do treino tanto quanto o WOD.',
+   [['Story 1 · Topo: Recuperação','Treinar forte todo dia é fácil. Recuperar todo dia é que é difícil.'],
+    ['Story 2 · Enquete','Você acorda dolorido com frequência? · Quase sempre. · Raramente.'],
+    ['Story 3 · Bastidores da coleta de sangue','Quando a recuperação não vem, a investigação começa pelos exames, que a gente coleta aqui mesmo na clínica.']]],
+  ['26','Urina escura depois do treino','Sinal de alerta.','Consultório.','25s',
+   'Dor muscular muito intensa, inchaço e urina escura depois de um treino pesado não são normais. Pode ser rabdomiólise, uma lesão muscular que pode afetar os rins. É mais comum em quem começa ou volta a treinar com intensidade alta demais, principalmente no calor e desidratado. Se isso acontecer, procure atendimento médico na hora.',
+   [['Story 1 · Topo: Assunto sério','Hoje um assunto sério, que todo mundo que faz CrossFit precisa conhecer.'],
+    ['Story 2 · Topo: Quem tem mais risco','Quem tá começando, quem voltou depois de um tempo parado, quem treina no calor e quem tá desidratado.'],
+    ['Story 3 · Fechamento','Progressão também é segurança. Intensidade se constrói.']]],
+  ['27','Creatina e CrossFit','Suplementar com propósito.','Consultório ou box.','25s',
+   'A creatina é um dos suplementos mais estudados do esporte e faz sentido em modalidades de força e alta intensidade, como o CrossFit. Mas faz sentido pra todo mundo? Na mesma dose? A indicação depende da sua rotina, dos seus exames e do seu objetivo. Suplemento bom é suplemento com motivo.',
+   [['Story 1 · Topo: A pergunta campeã','Creatina é, de longe, o assunto mais perguntado aqui no consultório.'],
+    ['Story 2 · Mostrar prescrição no computador, sem dados do paciente','Aqui a gente define se faz sentido, qual a dose e acompanha a evolução.'],
+    ['Story 3 · Enquete','Você toma creatina? · Com orientação. · Por conta própria.']]]
+ ],
+ T:[
+  ['R','O seu WOD não precisa te destruir para funcionar.','Cansaço extremo não é sinônimo de treino bom. O que importa é evoluir semana após semana.'],
+  ['R','Low carb e CrossFit: a conta que não fecha.','Treino de alta intensidade depende de carboidrato. Explique sem demonizar nenhuma dieta.'],
+  ['R','Treino de atleta, prato de dieta.','Disponibilidade de energia baixa: comer pouco e treinar forte trava a evolução, o sono e a recuperação.'],
+  ['C','Seis sinais de que você precisa de um dia de descanso','Carga caindo, sono ruim, dor que não passa, irritação, frequência cardíaca de repouso alta e falta de vontade de treinar.'],
+  ['R','Dor muscular de três dias não é medalha.','Quando a dor é adaptação e quando é sinal de que a dose passou do ponto.'],
+  ['R','Pré-treino forte e insônia: a conexão.','Cafeína à noite, sono curto e o ciclo de precisar de mais estimulante no dia seguinte.'],
+  ['R','Por que você trava no metcon e não na força.','Energia disponível e condicionamento: o que o prato tem a ver com o fim do WOD.'],
+  ['R','Proteína: quem faz CrossFit costuma comer menos do que precisa.','Mostre um dia comum e faça a conta na tela.'],
+  ['R','Anabolizante não é atalho, é risco.','Conteúdo firme e educativo: hormônio para desempenho é vedado e traz consequências à saúde. Nunca sugerir uso.'],
+  ['R','Mulher que faz CrossFit fica "grande"? O mito.','O que realmente muda na composição corporal com treino de força.'],
+  ['S','Enquete: você treina de manhã cedo ou à noite?','Abre a pauta sobre alimentação e sono conforme o horário do treino.'],
+  ['R','Box quente no verão: hidratação em treino de alta intensidade.','Suor, sódio e por que largar desidratado derruba o rendimento.'],
+  ['R','CrossFit depois dos 40: intensidade com estratégia.','Recuperação mais lenta, massa muscular e por que medir faz diferença.'],
+  ['P','Intensidade exige estrutura.','Post de posicionamento da modalidade, com uma foto sua no box.']
+ ],
+ M:[
+  ['R','Os exames que eu peço para quem faz CrossFit.','Hemograma, ferritina, vitamina D, B12, função renal e marcadores musculares, explicados um a um.'],
+  ['R','Exame na tela: CK alta depois de um treino pesado.','Exame real, sem nome. O que é esperado depois do treino e o que é sinal de alerta.'],
+  ['C','Creatina, cafeína, beta-alanina e whey: o que cada um faz','Um slide para cada, sempre com a ressalva de que a indicação é individual.'],
+  ['R','Como eu leio a bioimpedância de quem faz CrossFit.','Ganhar músculo pode subir a balança, e está tudo certo.'],
+  ['R','O armário de suplementos do paciente: o que fica e o que sai.','Mostre, sem marca, a pilha que chega ao consultório e o que costuma sobrar.'],
+  ['C','O prato de quem treina cedo e de quem treina à noite','Guia salvável com o antes e o depois de cada horário.'],
+  ['R','Bastidor: do box para o consultório.','Lifestyle: treino de manhã, consultório à tarde.'],
+  ['R','Quanta proteína e como dividir ao longo do dia.','Por que a faixa é individual e por que distribuir importa.'],
+  ['R','Preparação para competição: o que eu ajusto.','Alimentação, sono e exames nas semanas de prova, como o Open.'],
+  ['R','Calorimetria: quanto você gasta parado e por que isso entra no plano.','Mostre o exame e como o resultado vira plano alimentar.'],
+  ['S','Caixinha: me pergunte sobre suplementação.','As melhores perguntas viram Reels.'],
+  ['R','O que eu reavalio depois de uma competição.','Exames, composição corporal e o ajuste para o próximo ciclo.']
+ ],
+ F:[
+  ['A','Treina CrossFit e sente que estagnou?','Você no box, convidando para a avaliação.','A'],
+  ['A','Acompanhamento médico e nutricional para quem treina em alta intensidade.','Mostre a estrutura: exames, composição corporal e nutricionista.','A'],
+  ['I','Intensidade exige estrutura. Consultório em Americana.','Sua foto no box, a frase e o botão.','A'],
+  ['A','O seu box tem competição marcada? Fale com a minha equipe.','Para grupos que vão competir juntos.','E'],
+  ['A','Pré-treino, creatina, whey… Traga tudo para a consulta e a gente revisa.','Convite para revisar o que faz sentido manter.','A'],
+  ['A','Quer saber como funciona o acompanhamento antes de marcar?','Para quem ainda tem dúvida. A equipe explica as etapas.','E'],
+  ['S','Stories no box: horários de avaliação nesta semana.','Sequência curta com o link de agendamento.','A'],
+  ['A','Você viu o vídeo sobre recuperação. Que tal investigar a sua?','Remarketing para quem assistiu ao Reel 25.','A'],
+  ['A','Treina em Americana, Sumaré, Nova Odessa ou Santa Bárbara? O consultório fica perto.','Mostre o caminho até a clínica.','A'],
+  ['A','Vai começar ou voltar ao CrossFit? Comece pela avaliação.','Convite para quem está começando, com o gancho da segurança.','A']
+ ],
+ CX:[
+  ['Creatina faz mal para o rim?','Em pessoas saudáveis, nas doses usuais, os estudos não mostram dano. Quem já tem doença renal precisa de avaliação antes.'],
+  ['Pré-treino vicia?','O corpo se acostuma com a cafeína e pede doses maiores. E o sono costuma pagar a conta.'],
+  ['Posso treinar em jejum?','Em treino de alta intensidade, o rendimento costuma cair. Algo leve antes ajuda.'],
+  ['Whey engorda?','Whey é proteína. Engordar ou não depende do total que você come no dia.'],
+  ['Urina escura depois do treino é normal?','Não. Junto com dor intensa e inchaço, procure atendimento médico na hora.'],
+  ['Quantos dias de descanso por semana?','Depende do volume e da recuperação. Treinar todo dia sem descanso costuma travar a evolução.'],
+  ['Hormônio ajuda a recuperar?','Hormônio com finalidade de desempenho é vedado e traz riscos. Recuperação se constrói com sono, comida e treino bem dosado.'],
+  ['Low carb funciona para quem faz CrossFit?','Para treino de alta intensidade, o carboidrato costuma fazer falta. O plano precisa ser individual.']
+ ]
+},
+
+corrida: {
+ n:'Corrida de rua', s:'Corrida', slug:'corrida', c:'#8F9BD6',
+ p:'Cada quilômetro começa antes da largada.',
+ d:'Do primeiro 5 km à maratona. Ferro, alimentação na prova longa, calor e saúde óssea de quem soma quilômetros toda semana.',
+ RT:[
+  ['16','Pace que não melhora','Não é só treino.','Pista ou parque, depois do treino.','25s',
+   'Você treina, segue a planilha, mas o seu pace simplesmente não melhora? Às vezes o problema não tá no treino. Ferro baixo, vitamina D, alimentação que não acompanha o volume e sono ruim também derrubam o rendimento de quem corre. Antes de aumentar a quilometragem, vale entender como tá funcionando o seu organismo.',
+   [['Story 1 · Topo: Planilha x corpo','Quem corre conhece essa sensação: você treina certinho e mesmo assim parece que o corpo não responde.'],
+    ['Story 2 · Enquete','O seu pace evoluiu nos últimos três meses? · Sim, tô evoluindo. · Tá parado.'],
+    ['Story 3 · Bastidores da coleta de sangue','Por isso a investigação começa pelos exames, que a gente coleta aqui mesmo na clínica.']]],
+  ['17','Ferro e corrida','Cada passada conta.','Consultório, com um exame na tela.','25s',
+   'Quem corre tem algumas particularidades quando o assunto é ferro. O impacto repetido, o suor e, nas mulheres, a menstruação aumentam as perdas. E a ferritina pode cair bem antes de aparecer uma anemia. Por isso, aqui na clínica, a gente não olha só o hemograma: avalia a reserva de ferro e interpreta tudo dentro da rotina de treino.',
+   [['Story 1 · Topo: Ferro e impacto','Pouca gente sabe, mas o próprio impacto da corrida pode contribuir pra perda de ferro.'],
+    ['Story 2 · Mostrar um exame real na tela, sem dados do paciente','Olha esse padrão: hemoglobina normal e ferritina já baixa. É esse tipo de detalhe que a gente procura.'],
+    ['Story 3 · Enquete','Você já avaliou a sua ferritina? · Sim. · Nunca ouvi falar.']]],
+  ['18','Alimentação na prova longa','Combustível para os 21 km.','Parque, com gel e garrafinha na mão.','25s',
+   'Meia maratona, maratona… a partir de uma hora, uma hora e meia de prova, o que você come e bebe no caminho faz diferença. O problema é que muita gente testa gel pela primeira vez no dia da prova. Estratégia de alimentação também se treina, e ela precisa ser pensada pra você: pro seu ritmo, pro seu intestino e pro clima da prova.',
+   [['Story 1 · Topo: Combustível','Pergunta pra quem corre prova longa: você já sabe o que vai comer no percurso?'],
+    ['Story 2 · Enquete','Você treina a alimentação da prova? · Sim, já testei tudo. · Decido na hora.'],
+    ['Story 3 · Mostrar nutricionista na clínica','Aqui a nutricionista monta essa estratégia junto com você, de acordo com a distância e o seu ritmo.']]],
+  ['19','Saúde óssea de quem corre','Osso também treina.','Consultório.','25s',
+   'Dor na canela ou no pé que só piora com o treino merece atenção. Volume alto, pouca comida, vitamina D baixa e, nas mulheres, alterações no ciclo menstrual aumentam o risco de lesão óssea por estresse. Correr mais exige um corpo com energia e estrutura pra isso. E isso se avalia.',
+   [['Story 1 · Topo: Dor que insiste','Corredor costuma ignorar a dor até não dar mais pra correr.'],
+    ['Story 2 · Topo: Energia disponível','Quando o treino aumenta e a alimentação não acompanha, o osso também sente.'],
+    ['Story 3 · Fechamento','Se a dor insiste, não é hora de aumentar a planilha. É hora de investigar.']]]
+ ],
+ T:[
+  ['R','Correr em jejum queima mais gordura? Não do jeito que você pensa.','O que acontece no corpo e por que o rendimento costuma cair nos treinos longos.'],
+  ['R','O muro dos 30 km tem explicação.','O estoque de energia acaba na maratona, e a alimentação no percurso adia esse momento.'],
+  ['R','Você corre para emagrecer e não emagrece?','Fome compensatória, o "eu mereço porque treinei" e a perda de músculo. Sem prometer resultado.'],
+  ['R','Corrida no calor: o erro de largar já desidratado.','O que beber nas horas antes da largada e os sinais de alerta no percurso.'],
+  ['C','Sinais de que você está treinando mais do que o corpo aguenta','Pace caindo, sono ruim, dores que não passam, irritação e resfriados repetidos.'],
+  ['R','Cãibra no quilômetro 15: falta de sal ou fadiga?','O que a evidência mostra e por que investigar antes de suplementar.'],
+  ['R','Corredora com ciclo irregular: isso não é normal.','Energia disponível baixa em mulheres que correm muito, e por que vale investigar.'],
+  ['R','Café antes da prova: quanto e quando.','A cafeína tem evidência, mas tolerância e sono são individuais. Nada de testar no dia.'],
+  ['R','Corre ao sol e a vitamina D está baixa? Acontece.','Exposição ao sol não garante nível adequado. Só o exame responde.'],
+  ['R','Começou a correr depois dos 40? O que eu olharia primeiro.','Exames, força e composição corporal antes de aumentar o volume.'],
+  ['S','Enquete: qual é a sua próxima prova? 5 km, 10 km, 21 km ou 42 km.','Separa o público por distância e alimenta a pauta.'],
+  ['R','Carboidrato não é inimigo de quem corre.','O papel do carboidrato no treino e na prova, sem demonizar nenhuma dieta.'],
+  ['R','Dormiu mal na véspera da prova? O sono que importa é o da semana.','Tira a ansiedade da noite anterior e valoriza a rotina.'],
+  ['P','Cada quilômetro começa antes da largada.','Post de posicionamento da modalidade, com uma foto sua correndo.']
+ ],
+ M:[
+  ['R','Exame na tela: ferritina baixa num corredor de 10 km.','Exame real, sem nome, lido em voz alta.'],
+  ['C','A semana da meia maratona: o que comer','Dias anteriores, véspera, café da manhã da prova e o que levar no percurso.'],
+  ['R','Como eu leio a bioimpedância de quem corre.','Peso, músculo e por que ficar "leve" a qualquer custo prejudica.'],
+  ['R','Gel, isotônico ou comida: o que eu indico para cada distância.','Sem dose padrão: a estratégia depende do ritmo e da tolerância.'],
+  ['R','Calorimetria para corredor: quanto você gasta parado.','Mostre o exame e como o resultado entra no plano alimentar.'],
+  ['R','Bastidor: treino de manhã no parque, consultório à tarde.','Lifestyle conectado à clínica.'],
+  ['C','Os exames que eu peço para quem vai correr uma maratona','Hemograma, ferritina, vitamina D, B12 e o que a história pedir.'],
+  ['R','Teste de suor: quanto líquido você perde por hora.','Pese-se antes e depois de um treino e explique a conta.'],
+  ['R','Treinar o intestino: por que testar a alimentação nos longões.','A estratégia da prova se constrói nos treinos longos.'],
+  ['R','O que eu ajusto quando o corredor vive cansado.','Energia disponível, vitamina D, proteína e sono antes de culpar a planilha.'],
+  ['S','Caixinha: me pergunte sobre alimentação na corrida.','As melhores perguntas viram Reels.'],
+  ['R','Pós-prova: o que eu reavalio depois de uma maratona.','Exames, composição corporal e o ajuste para o próximo ciclo.']
+ ],
+ F:[
+  ['A','Vai correr a sua primeira meia maratona? Prepare o corpo antes da largada.','Você no parque, convidando para a avaliação pré-prova.','A'],
+  ['A','Segue a planilha e o pace não sai do lugar? Vale investigar.','Convite direto para investigar a queda de rendimento.','A'],
+  ['I','Cada quilômetro começa antes da largada. Consultório em Americana.','Sua foto correndo, a frase e o botão.','A'],
+  ['A','A sua assessoria de corrida tem prova marcada? Fale com a minha equipe.','Para grupos e assessorias.','E'],
+  ['A','Cansaço que volta toda vez que você aumenta o volume?','Convite para avaliar antes de subir a quilometragem.','A'],
+  ['A','Quer saber como funciona o acompanhamento antes de marcar?','Para quem ainda tem dúvida.','E'],
+  ['S','Stories pós-treino: horários de avaliação nesta semana.','Sequência curta com o link de agendamento.','A'],
+  ['A','Você viu o vídeo sobre ferro. Já avaliou o seu?','Remarketing para quem assistiu ao Reel 17.','A'],
+  ['A','Corre em Americana, Sumaré, Nova Odessa ou Santa Bárbara? O consultório fica perto.','Mostre o caminho até a clínica.','A'],
+  ['A','Maratona no calendário? Comece a preparação pelo exame.','Convite para a avaliação pré-prova.','A']
+ ],
+ CX:[
+  ['Preciso comer antes de correr de manhã?','Para treino leve e curto, nem sempre. Para treino longo ou intenso, algo leve antes costuma render mais.'],
+  ['Quantos géis eu uso numa meia maratona?','Depende do seu tempo de prova e da sua tolerância. O ideal é definir e testar nos treinos longos.'],
+  ['Corredor precisa de suplemento de ferro?','Só se o exame mostrar necessidade. Ferro sem indicação pode fazer mal.'],
+  ['Isotônico ou água na corrida?','Em corridas curtas, água basta. Em provas longas e no calor, sódio e carboidrato ajudam.'],
+  ['Perder peso me deixa mais rápido?','Pode ajudar, mas perder músculo ou comer pouco derruba o rendimento e aumenta o risco de lesão.'],
+  ['Por que tenho dor de barriga na corrida?','Comida rica em fibra ou gordura antes, excesso de gel e ansiedade de prova estão entre as causas comuns.'],
+  ['Café antes da prova ajuda?','Pode ajudar quem já está acostumado. Não teste no dia da prova.'],
+  ['Com que idade dá para começar a correr?','Em qualquer idade, com avaliação e progressão adequadas.']
+ ]
+},
+
+beach: {
+ n:'Beach Tennis', s:'Beach', slug:'beach-tennis', c:'#5FB3A6',
+ p:'Sol, areia e rendimento até o último ponto.',
+ d:'Calor, areia e torneio o dia inteiro. Hidratação, força de perna e energia para jogar a final tão bem quanto o primeiro jogo.',
+ RT:[
+  ['20','Calor na areia','O sol também joga.','Quadra de areia, depois de um jogo.','25s',
+   'Quem joga beach tennis sabe: areia quente, sol forte e jogo atrás de jogo. Nessas condições, o corpo perde muito líquido e sal pelo suor, e isso derruba o rendimento, a concentração e aumenta o risco de cãibra. Hidratação no beach tennis não é só levar uma garrafinha. É ter estratégia antes, durante e depois do jogo.',
+   [['Story 1 · Topo: Calor na arena','Olha o calor dessa areia hoje. Quem joga sabe o quanto o corpo sofre.'],
+    ['Story 2 · Enquete','Você já passou mal jogando no calor? · Já. · Nunca.'],
+    ['Story 3 · Conexão com a clínica','Aqui a gente avalia o quanto você perde de líquido e monta uma estratégia de hidratação pro seu jogo.']]],
+  ['21','Torneio o dia inteiro','Energia para o quinto jogo.','Arena de beach tennis.','25s',
+   'Dia de torneio de beach tennis às vezes são quatro, cinco jogos no mesmo dia. Se você só toma água e come um salgado entre um jogo e outro, chega no fim sem energia nenhuma. O que você come entre as partidas pode decidir como você joga a final. Por isso essa estratégia precisa ser pensada antes do torneio.',
+   [['Story 1 · Topo: O último jogo','Quem já jogou torneio sabe: o último jogo é sempre o mais difícil.'],
+    ['Story 2 · Enquete','O que você come entre os jogos? · Tenho uma estratégia. · O que tiver na arena.'],
+    ['Story 3 · Mostrar nutricionista na clínica','A nutricionista daqui monta esse plano de acordo com o número de jogos e o seu horário.']]],
+  ['22','A areia cobra das pernas','Força que vem da base.','Ao lado da bioimpedância.','25s',
+   'Jogar na areia exige muito mais da perna do que jogar em quadra firme. Cada deslocamento pede força, equilíbrio e explosão. E isso depende de massa muscular. Por isso, pra quem joga beach tennis, a gente avalia a composição corporal: não pra olhar só o peso, mas pra entender se você tem músculo pra sustentar o seu jogo.',
+   [['Story 1 · Topo: Areia pesa','A areia é bonita, mas é pesada pra perna.'],
+    ['Story 2 · Mostrar bioimpedância','Esse exame mostra quanto de músculo você tem. É isso que sustenta o seu deslocamento na areia.'],
+    ['Story 3 · Enquete','Você faz musculação além do beach? · Faço. · Só jogo.']]],
+  ['23','Vitamina D e sol','Sol não é exame.','Arena, com o sol ao fundo.','25s',
+   'Muita gente acha que, por jogar beach tennis no sol, a vitamina D tá garantida. Nem sempre. Protetor solar, horário, tom de pele e até a absorção individual interferem nisso. E a vitamina D tem relação com a saúde muscular e óssea. Por isso o único jeito de saber é pelo exame.',
+   [['Story 1 · Topo: Uma surpresa','Vou te contar uma coisa que surpreende muita gente que joga ao sol.'],
+    ['Story 2 · Mostrar um exame real na tela, sem dados do paciente','Esse é um exemplo do que eu vejo com frequência: quem vive no sol e mesmo assim tem a vitamina D baixa.'],
+    ['Story 3 · Enquete','Você sabe como tá a sua vitamina D? · Sei. · Nunca medi.']]]
+ ],
+ T:[
+  ['R','Beach tennis é exercício de verdade? É, e o corpo sente.','Explosão, deslocamento na areia e o que isso exige de quem começou agora.'],
+  ['R','Por que a panturrilha sofre tanto na areia.','Força, fadiga e hidratação.'],
+  ['R','A cerveja depois do beach e a sua recuperação.','O que o álcool faz com a reidratação e o sono, sem tom de sermão.'],
+  ['R','Jogar ao meio-dia no verão: o risco que ninguém leva a sério.','Sinais de alerta do calor e o que fazer.'],
+  ['C','O que levar na bolsa para um dia de torneio','Água, eletrólito, lanches com carboidrato, protetor e boné. Guia para salvar.'],
+  ['R','Cãibra no tie-break: não é só falta de magnésio.','Fadiga muscular, suor e sal. Investigar antes de suplementar.'],
+  ['R','Comecei a jogar e não emagreci. Por quê?','A fome depois do jogo, o lanche da arena e o happy hour. Sem prometer resultado.'],
+  ['R','Beach tennis depois dos 40: o que muda.','Massa muscular, recuperação e por que medir faz diferença.'],
+  ['R','Dor de cabeça depois do jogo no sol pode ser desidratação.','Como perceber e o que fazer antes do próximo jogo.'],
+  ['S','Enquete: quantas vezes por semana você joga?','Separa o público e alimenta a pauta.'],
+  ['R','Café antes do jogo: ajuda no foco?','Cafeína, horário e o impacto no sono.'],
+  ['R','O lanche da arena: o que escolher entre um jogo e outro.','Mostre as opções comuns e o que funciona melhor.'],
+  ['R','Joga todo dia? A recuperação também é parte do jogo.','Sono, comida e descanso entre os jogos.'],
+  ['P','Sol, areia e rendimento até o último ponto.','Post de posicionamento da modalidade, com uma foto sua na areia.']
+ ],
+ M:[
+  ['R','Exame na tela: a vitamina D de quem joga ao sol.','Exame real, sem nome, lido em voz alta.'],
+  ['R','Teste de suor na arena: quanto você perde num jogo.','Pese-se antes e depois da partida e explique a conta.'],
+  ['C','Plano de hidratação para um dia de torneio','Antes, entre os jogos e depois. Guia para salvar.'],
+  ['R','O que a nutricionista monta para quem joga torneio.','Plano por número de jogos e horário.'],
+  ['R','Bastidor: um fim de tarde na arena.','Lifestyle conectado à clínica.'],
+  ['R','Como eu leio a composição corporal de quem joga beach.','Músculo de perna, gordura e o que o peso não mostra.'],
+  ['C','Os exames que eu olho em quem joga beach tennis com frequência','Hemograma, ferritina, vitamina D, B12 e o que a queixa pedir.'],
+  ['R','Eletrólito: quando faz sentido e quando é só marketing.','Jogo curto, jogo longo e calor: o que muda.'],
+  ['R','Recuperação depois de um torneio: o que comer e como dormir.','O dia seguinte também é parte do torneio.'],
+  ['R','Por que eu pergunto sobre o seu happy hour na consulta.','Álcool, sono e recuperação entram no plano.'],
+  ['S','Caixinha: me pergunte sobre alimentação no torneio.','As melhores perguntas viram Reels.'],
+  ['R','Conversa na arena: a dúvida que os outros jogadores mais me trazem.','Grave com um parceiro de jogo, com autorização de imagem.']
+ ],
+ F:[
+  ['A','Joga beach tennis e chega acabado no fim do torneio?','Você na arena, convidando para a avaliação.','A'],
+  ['A','Acompanhamento médico e nutricional para quem joga beach tennis.','Mostre a estrutura: exames, composição corporal e nutricionista.','A'],
+  ['I','Sol, areia e rendimento. Consultório em Americana.','Sua foto na areia, a frase e o botão.','A'],
+  ['A','A sua arena tem torneio marcado? Fale com a minha equipe.','Para grupos e turmas que vão competir.','E'],
+  ['A','Cãibra na areia toda semana? Vale investigar.','Convite direto, gravado na arena.','A'],
+  ['A','Quer entender como funciona antes de marcar?','Para quem ainda tem dúvida.','E'],
+  ['S','Stories na arena: tenho horários nesta semana.','Sequência curta com o link de agendamento.','A'],
+  ['A','Você viu o vídeo sobre o calor na areia. Que tal um plano para o seu jogo?','Remarketing para quem assistiu ao Reel 20.','A'],
+  ['A','Joga em Americana, Sumaré, Nova Odessa ou Santa Bárbara? O consultório fica perto.','Mostre o caminho até a clínica.','A'],
+  ['A','Começou no beach depois dos 40? Comece também pela avaliação.','Convite para avaliar força, composição corporal e exames.','A']
+ ],
+ CX:[
+  ['Água de coco hidrata melhor que isotônico?','Tem potássio, mas pouco sódio. Em jogo longo e no calor, pode não bastar sozinha.'],
+  ['Posso jogar em jejum de manhã?','Jogo leve, talvez. Torneio, não: coma algo antes.'],
+  ['Quanto beber num dia de torneio?','Depende de quanto você sua. Pesar-se antes e depois de um jogo dá a base.'],
+  ['Cerveja hidrata?','Não. O álcool aumenta a perda de líquido e atrapalha a recuperação.'],
+  ['Beach tennis emagrece?','Pode ajudar, mas o foco aqui é jogar melhor e recuperar bem. O peso vem como consequência da rotina.'],
+  ['Protetor solar atrapalha a vitamina D?','Pode reduzir a produção, mas o protetor continua indispensável. A vitamina D se acompanha pelo exame.'],
+  ['O que comer entre um jogo e outro?','Algo leve com carboidrato, como fruta, pão ou barrinha. Evite fritura e excesso de gordura.'],
+  ['Dor na panturrilha depois do jogo é normal?','No começo ou depois de jogos longos, pode ser. Se aparece sempre ou piora, vale avaliar.']
  ]
 },
 
